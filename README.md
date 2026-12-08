@@ -6,8 +6,15 @@ A fully static site (plain HTML/CSS/JS, no build step, no backend) — ready to 
 
 - `index.html` — home
 - `product.html` — deep dive on what's already built in the app (screenshots + a short demo video)
-- `pilot.html` — the paid founding pilot offer (Vienna), FAQ, apply CTA
+- `pilot.html` — the free pilot (Vienna): try it yourself in the app, or sign up and we help you set up; FAQ, sign-up form
 - `about.html` — mission, vision, values, story
+
+Every page (EN + DE) also has:
+
+- the **newsletter** form above the footer (`js/waitlist.js` → `POST /api/waitlist`; the API path and the `.waitlist` CSS classes keep the old name, old `#waitlist` links still land on it);
+- the **feedback** button bottom right (`js/feedback.js` → `POST /api/site-feedback`): a problem or an idea, stored as an untrusted bug report / feature request in the app's report list (`app_starttofind/docs/feedback-reports.md`).
+
+Both forms post to `<meta name="api-url">` (`https://api.starttofind.com`). For a local test add `?api=http://localhost:3000` to the page URL (localhost / 127.0.0.1 only). Deploy the backend before a website version that uses a new endpoint.
 
 ## Before you publish
 

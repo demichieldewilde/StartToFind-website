@@ -767,3 +767,63 @@ fieldset.pf-field { border: 0; padding: 0; margin: 0; }
 .waitlist-msg { margin: 12px 0 0; font-weight: 700; font-size: 14px; color: var(--ink); }
 .waitlist-msg.is-error { color: #8c1d16; }
 .waitlist + footer { margin-top: 0; }
+
+/* ---------- Newsletter: the section keeps the .waitlist classes; old #waitlist links land here too ---------- */
+.anchor-alias { display: block; height: 0; overflow: hidden; }
+
+/* ---------- Feedback button + dialog (every page, js/feedback.js) ---------- */
+.sf-open {
+  position: fixed; right: 18px; bottom: 18px; z-index: 90;
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 10px 16px; border-radius: 999px; border: 0; cursor: pointer;
+  background: var(--dark); color: #fff; font: inherit; font-size: 13.5px; font-weight: 800;
+  box-shadow: 0 6px 22px rgba(15, 26, 23, 0.28);
+}
+.sf-open:hover { background: var(--primary-deeper); }
+.sf-open:focus-visible { outline: 3px solid var(--lime); outline-offset: 3px; }
+.sf-open-icon {
+  display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%;
+  background: var(--lime); color: var(--dark); font-size: 13px; font-weight: 800; line-height: 1;
+}
+@media (max-width: 480px) { .sf-open { right: 12px; bottom: 12px; padding: 9px 13px; font-size: 13px; } }
+@media print { .sf-open { display: none; } }
+
+.sf-dialog {
+  width: min(560px, calc(100vw - 24px)); max-height: calc(100vh - 24px); overflow: auto;
+  border: 0; border-radius: var(--radius); padding: 24px 26px 26px;
+  background: var(--card); color: var(--body); box-shadow: 0 24px 80px rgba(15, 26, 23, 0.35);
+}
+.sf-dialog::backdrop { background: rgba(9, 18, 15, 0.55); }
+.sf-dialog [hidden] { display: none !important; }
+@media (max-width: 480px) { .sf-dialog { padding: 18px 16px 20px; } }
+.sf-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.sf-head h2 { margin: 0; font-size: 22px; color: var(--ink); letter-spacing: -0.3px; line-height: 1.25; }
+.sf-x {
+  flex-shrink: 0; width: 40px; height: 40px; margin: -6px -8px 0 0; border: 0; border-radius: 10px;
+  background: transparent; color: var(--ink); font-size: 26px; line-height: 1; cursor: pointer;
+}
+.sf-x:hover { background: var(--panel); }
+.sf-x:focus-visible { outline: 3px solid var(--lime); outline-offset: 1px; }
+.sf-intro { margin: 6px 0 18px; font-size: 14.5px; }
+.sf-form { display: flex; flex-direction: column; gap: 16px; }
+.sf-form .pf-radios { grid-template-columns: 1fr 1fr; gap: 10px; }
+@media (max-width: 480px) { .sf-form .pf-radios { grid-template-columns: 1fr; } }
+.sf-form .pf-radio span { padding: 11px 12px 11px 40px; font-size: 13px; }
+.sf-form .pf-radio span::before { left: 14px; top: 14px; }
+.sf-form textarea { min-height: 120px; }
+.sf-note { margin: 0; font-size: 12.5px; color: var(--muted); }
+.sf-url { word-break: break-all; color: var(--body); }
+.sf-alert { margin: 0; }
+.sf-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.sf-actions .btn { padding: 12px 22px; }
+.sf-actions .btn[disabled] { opacity: 0.65; cursor: progress; transform: none; }
+.sf-success { text-align: center; padding: 10px 0 4px; }
+.sf-success .pf-success-icon {
+  width: 52px; height: 52px; border-radius: 50%; background: var(--lime); color: var(--dark);
+  display: grid; place-items: center; font-size: 26px; font-weight: 800; margin: 0 auto 14px;
+}
+.sf-success-title { font-size: 20px; font-weight: 800; color: var(--ink); margin: 0 0 6px; }
+.sf-success-title:focus { outline: none; }
+.sf-success-sub { margin: 0 0 18px; font-size: 14px; }
+.sf-success-sub:empty { display: none; }
+.sf-success .btn { margin-top: 10px; }

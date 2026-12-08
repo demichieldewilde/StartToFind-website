@@ -1,7 +1,7 @@
-/* Waitlist / newsletter signup: just an email address.
+/* Newsletter signup (was the waitlist; the API path and CSS classes keep the old name): just an email address.
  * Posts to <meta name="api-url"> + /api/waitlist (?api=http://localhost:3000
  * overrides it for local testing, localhost / 127.0.0.1 only).
- * Contract: FindIt/backend/src/server/registerWaitlistRoutes.ts
+ * Contract: app_starttofind/backend/src/server/registerWaitlistRoutes.ts
  */
 (function () {
   "use strict";
@@ -12,15 +12,15 @@
   var T = {
     en: {
       invalid: "Please enter a valid email address.",
-      sending: "Adding…",
-      done: "Thanks! You're on the list. We'll email you when StartToFind launches near you.",
+      sending: "Subscribing…",
+      done: "Thanks! You're subscribed. We'll send you news and updates about StartToFind.",
       rate_limited: "Too many signups from this network. Please try again later.",
-      failed: "We couldn't add you right now. Please try again, or email " + MAIL + "."
+      failed: "We couldn't subscribe you right now. Please try again, or email " + MAIL + "."
     },
     de: {
       invalid: "Bitte eine gültige E-Mail-Adresse eingeben.",
-      sending: "Wird eingetragen …",
-      done: "Danke! Sie stehen auf der Warteliste. Wir melden uns, sobald StartToFind in Ihrer Nähe startet.",
+      sending: "Wird angemeldet …",
+      done: "Danke! Sie haben den Newsletter abonniert. Wir schicken Ihnen Neuigkeiten und Updates zu StartToFind.",
       rate_limited: "Zu viele Anmeldungen aus diesem Netzwerk. Bitte später erneut versuchen.",
       failed: "Das hat gerade nicht geklappt. Bitte erneut versuchen oder an " + MAIL + " schreiben."
     }

@@ -1,17 +1,14 @@
-/* Pilot page: the application form for the pilot with encoding by us.
+/* Pilot page: the sign-up form for "sign up and we help you set it up".
+ * The pilot is free (Dec 2026); shops that want to try it themselves go
+ * straight to the app and need no form.
  * Used by pilot.html and pilot-de.html. The page language comes
  * from <html lang>; the API base URL from <meta name="api-url">. For local
  * testing, ?api=http://localhost:3000 overrides it (localhost / 127.0.0.1 only).
- * Contract: FindIt/backend/src/server/registerPilotApplicationsRoutes.ts
+ * Contract: app_starttofind/backend/src/server/registerPilotApplicationsRoutes.ts
  */
 (function () {
   "use strict";
 
-  // Pilot terms (keep in sync with ENCODING_PRICE_EUR / AD_CREDIT_MULTIPLIER /
-  // FREE_ANALYTICS_YEARS in the backend).
-  var PRICE_PER_PRODUCT = 1;
-  var AD_CREDIT_MULTIPLIER = 2;
-  var ANALYTICS_YEARS = 3;
   var MAX_PRODUCTS = 1000000;
   var MAIL = "info@starttofind.com";
 
@@ -26,23 +23,18 @@
       email_invalid: "Please enter a valid email address.",
       phone_invalid: "Please enter a valid phone number.",
       count_invalid: "Please enter a whole number between 0 and 1,000,000.",
-      count_required: "Please give an approximate number of products so we can calculate the pilot fee.",
       option_required: "Please choose one of the pilot options.",
       shop_type_required: "Please choose a shop type.",
       consent_required: "Please agree to the privacy note so we can contact you.",
       summary: "Please correct the highlighted fields.",
       sending: "Sending…",
-      rate_limited: "Too many applications from this network. Please try again later or email us.",
-      network: "We couldn't send your application. Please check your connection and try again, or email us directly.",
-      server: "Something went wrong on our side. Please try again, or email us directly.",
-      years: function (n) { return n + " years"; },
-      free_line: "Free pilot: no fee. You encode your products in the app, we help you get started.",
-      fee_line: "Pilot fee {fee} → {credit} ad credit + {years} of free analytics.",
-      success_paid: "Your pilot with encoding by us: {count} products, pilot fee {fee}, back as {credit} ad credit, plus {years} of free analytics.",
-      success_free: "Your free pilot: no fee, you encode your products in the app and we help you get started.",
-      mail_subject: "StartToFind pilot application",
-      mail_intro: "Hello StartToFind team, I'd like to apply for a pilot:",
-      option_names: { self_encoding: "Free pilot (we encode ourselves)", encoding_by_us: "Pilot with encoding by StartToFind" }
+      rate_limited: "Too many sign-ups from this network. Please try again later or email us.",
+      network: "We could not send your sign-up. Please check your connection and try again, or email us.",
+      server: "Something went wrong on our side. Please try again, or email us.",
+      success_terms: "The pilot is free. We help you get your floor plan and your products into the app, and we come by your shop to speed it up.",
+      mail_subject: "StartToFind pilot sign-up",
+      mail_intro: "Hello StartToFind team, I would like to sign up for the pilot:",
+      option_names: { self_encoding: "I set it up myself", encoding_by_us: "Please help me set it up" }
     },
     de: {
       required: "Dieses Feld ist erforderlich.",
@@ -50,23 +42,18 @@
       email_invalid: "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
       phone_invalid: "Bitte geben Sie eine gültige Telefonnummer ein.",
       count_invalid: "Bitte geben Sie eine ganze Zahl zwischen 0 und 1.000.000 ein.",
-      count_required: "Bitte geben Sie eine ungefähre Produktanzahl an, damit wir die Pilotgebühr berechnen können.",
       option_required: "Bitte wählen Sie eine der Pilot-Optionen.",
       shop_type_required: "Bitte wählen Sie eine Geschäftsart.",
       consent_required: "Bitte stimmen Sie dem Datenschutzhinweis zu, damit wir Sie kontaktieren können.",
       summary: "Bitte korrigieren Sie die markierten Felder.",
       sending: "Wird gesendet …",
-      rate_limited: "Zu viele Bewerbungen aus diesem Netzwerk. Bitte versuchen Sie es später erneut oder schreiben Sie uns per E-Mail.",
-      network: "Ihre Bewerbung konnte nicht gesendet werden. Bitte prüfen Sie Ihre Verbindung und versuchen Sie es erneut, oder schreiben Sie uns direkt per E-Mail.",
-      server: "Bei uns ist etwas schiefgelaufen. Bitte versuchen Sie es erneut, oder schreiben Sie uns direkt per E-Mail.",
-      years: function (n) { return n + " Jahre"; },
-      free_line: "Kostenloses Pilotprojekt: keine Gebühr. Sie erfassen Ihre Produkte selbst in der App, wir helfen beim Start.",
-      fee_line: "Pilotgebühr {fee} → {credit} Werbeguthaben + {years} kostenlose Analytics.",
-      success_paid: "Ihr Pilotprojekt mit Erfassung durch uns: {count} Produkte, Pilotgebühr {fee}, zurück als {credit} Werbeguthaben, plus {years} kostenlose Analytics.",
-      success_free: "Ihr kostenloses Pilotprojekt: keine Gebühr, Sie erfassen Ihre Produkte in der App und wir helfen beim Start.",
-      mail_subject: "StartToFind Pilotprojekt – Bewerbung",
-      mail_intro: "Hallo StartToFind-Team, ich möchte mich für ein Pilotprojekt bewerben:",
-      option_names: { self_encoding: "Kostenloses Pilotprojekt (Selbsterfassung)", encoding_by_us: "Pilotprojekt mit Erfassung durch StartToFind" }
+      rate_limited: "Zu viele Anmeldungen aus diesem Netzwerk. Bitte versuchen Sie es später erneut oder schreiben Sie uns eine E-Mail.",
+      network: "Ihre Anmeldung konnte nicht gesendet werden. Bitte prüfen Sie Ihre Verbindung und versuchen Sie es erneut, oder schreiben Sie uns eine E-Mail.",
+      server: "Bei uns ist etwas schiefgelaufen. Bitte versuchen Sie es erneut, oder schreiben Sie uns eine E-Mail.",
+      success_terms: "Das Pilotprojekt ist kostenlos. Wir helfen Ihnen, Ihren Grundriss und Ihre Produkte in die App zu bringen, und kommen in Ihrem Geschäft vorbei, damit es schneller geht.",
+      mail_subject: "StartToFind Pilotprojekt: Anmeldung",
+      mail_intro: "Hallo StartToFind-Team, ich möchte mich für das Pilotprojekt anmelden:",
+      option_names: { self_encoding: "Ich richte es selbst ein", encoding_by_us: "Bitte helfen Sie mir beim Einrichten" }
     }
   }[lang];
 
@@ -74,7 +61,6 @@
   var EMAIL_RE = /^[^\s@"<>()[\]\\,;:]+@[^\s@"<>()[\]\\,;:]+\.[^\s@"<>()[\]\\,;:]{2,}$/;
   var PHONE_RE = /^\+?[0-9 ()./-]{5,40}$/;
 
-  var money = new Intl.NumberFormat(LOCALE, { style: "currency", currency: "EUR", currencyDisplay: "narrowSymbol", minimumFractionDigits: 0, maximumFractionDigits: 0 });
   var count = new Intl.NumberFormat(LOCALE);
   function fill(tpl, vars) { return tpl.replace(/\{(\w+)\}/g, function (_, k) { return vars[k] == null ? "" : vars[k]; }); }
 
@@ -86,10 +72,6 @@
     if (!/^\d+$/.test(s)) return NaN;
     var n = Number(s);
     return n > MAX_PRODUCTS ? NaN : n;
-  }
-  function terms(n) {
-    var fee = n * PRICE_PER_PRODUCT;
-    return { fee: fee, credit: fee * AD_CREDIT_MULTIPLIER };
   }
 
   function apiBase() {
@@ -117,41 +99,19 @@
     var formError = document.getElementById("pf-form-error");
     var formErrorText = document.getElementById("pf-form-error-text");
     var successBox = document.getElementById("pf-success");
-    var countInput = document.getElementById("pf-count");
-    var countReq = document.getElementById("pf-count-req");
-    var feeOut = document.getElementById("pf-fee");
-
-    // The free pilot needs no form (shops sign up in the app), so the page
-    // ships a fixed hidden pilot_option=encoding_by_us. Radios still work if present.
+    // Trying it yourself needs no form (shops sign up in the app), so the page
+    // ships a fixed hidden pilot_option=encoding_by_us ("we help you set it up").
+    // Radios still work if present.
     function option() {
       var r = form.querySelector('input[name="pilot_option"]:checked') ||
         form.querySelector('input[type="hidden"][name="pilot_option"]');
       return r ? r.value : "";
     }
 
-    function updateOption() {
-      var byUs = option() === "encoding_by_us";
-      countInput.required = byUs;
-      countInput.setAttribute("aria-required", byUs ? "true" : "false");
-      if (countReq) countReq.hidden = !byUs;
-      updateFee();
-    }
-    function updateFee() {
-      var opt = option();
-      if (!opt) { feeOut.hidden = true; return; }
-      feeOut.hidden = false;
-      if (opt === "self_encoding") { feeOut.textContent = T.free_line; return; }
-      var n = parseCount(countInput.value);
-      if (n === null || isNaN(n)) n = 0;
-      var t = terms(n);
-      feeOut.textContent = fill(T.fee_line, { fee: money.format(t.fee), credit: money.format(t.credit), years: T.years(ANALYTICS_YEARS) });
-    }
     form.addEventListener("change", function (e) {
-      if (e.target.name === "pilot_option") { updateOption(); clearError("pilot_option"); }
+      if (e.target.name === "pilot_option") clearError("pilot_option");
       else if (e.target.name && e.target.getAttribute("aria-invalid")) clearError(e.target.name);
     });
-    countInput.addEventListener("input", updateFee);
-    updateOption();
 
     // Field errors: <p id="pf-err-FIELD" class="field-error">, referenced from aria-describedby.
     function controlsFor(field) {
@@ -216,7 +176,6 @@
       if (!option()) errors.pilot_option = T.option_required;
       var n = parseCount(val("approx_product_count"));
       if (n !== null && isNaN(n)) errors.approx_product_count = T.count_invalid;
-      else if (n === null && option() === "encoding_by_us") errors.approx_product_count = T.count_required;
       if (!form.elements.consent.checked) errors.consent = T.consent_required;
       return errors;
     }
@@ -310,21 +269,10 @@
       });
     });
 
-    function showSuccess(res, sent) {
+    function showSuccess() {
       var termsEl = document.getElementById("pf-success-terms");
       if (termsEl) {
-        // Figures come from the server response (it computes and stores them).
-        var opt = res.pilot_option || sent.pilot_option;
-        if (opt === "encoding_by_us" && typeof res.pilot_fee_eur === "number") {
-          termsEl.textContent = fill(T.success_paid, {
-            count: sent.approx_product_count == null ? "" : count.format(sent.approx_product_count),
-            fee: money.format(res.pilot_fee_eur),
-            credit: money.format(res.ad_credit_eur),
-            years: T.years(res.free_analytics_years || ANALYTICS_YEARS)
-          });
-        } else {
-          termsEl.textContent = T.success_free;
-        }
+        termsEl.textContent = T.success_terms;
         termsEl.hidden = false;
       }
       form.hidden = true;
