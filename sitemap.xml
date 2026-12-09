@@ -40,4 +40,24 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://starttofind.com/about"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://starttofind.com/about-de"/>
   </url>
+  <url>
+    <loc>https://starttofind.com/blog</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://starttofind.com/blog"/>
+    <xhtml:link rel="alternate" hreflang="de-AT" href="https://starttofind.com/blog-de"/>
+  </url>
+  <url>
+    <loc>https://starttofind.com/blog-de</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://starttofind.com/blog"/>
+    <xhtml:link rel="alternate" hreflang="de-AT" href="https://starttofind.com/blog-de"/>
+  </url>
+  <url>
+    <loc>https://starttofind.com/blog-why-start-to-find</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://starttofind.com/blog-why-start-to-find"/>
+    <xhtml:link rel="alternate" hreflang="de-AT" href="https://starttofind.com/blog-why-start-to-find-de"/>
+  </url>
+  <url>
+    <loc>https://starttofind.com/blog-why-start-to-find-de</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://starttofind.com/blog-why-start-to-find"/>
+    <xhtml:link rel="alternate" hreflang="de-AT" href="https://starttofind.com/blog-why-start-to-find-de"/>
+  </url>
 </urlset>

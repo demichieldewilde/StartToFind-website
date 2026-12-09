@@ -7,7 +7,29 @@ A fully static site (plain HTML/CSS/JS, no build step, no backend) — ready to 
 - `index.html` — home
 - `product.html` — deep dive on what's already built in the app (screenshots + a short demo video)
 - `pilot.html` — the free pilot (Vienna): try it yourself in the app, or sign up and we help you set up; FAQ, sign-up form
-- `about.html` — mission, vision, values, story
+- `about.html` — mission, vision, values, story, the founder
+- `blog.html` — blog index; one article per LinkedIn post (see "Blog" below). Not in the nav yet.
+
+`css/content.css` holds the founder card and blog styles, kept apart from `style.css`.
+
+## Blog
+
+Each blog article goes online only after its LinkedIn post is live. Until then the article file exists but is a draft: `noindex`, a yellow draft banner, not in `sitemap.xml`, and its card on `blog.html` / `blog-de.html` is commented out.
+
+| LinkedIn post | English | Deutsch | Status |
+|---|---|---|---|
+| 1. Why we started | `blog-why-start-to-find.html` | `blog-why-start-to-find-de.html` | live (LinkedIn 8 Dec 2026) |
+| 2. One in two leave empty-handed | `blog-empty-handed.html` | `blog-empty-handed-de.html` | draft |
+| 3. First testers | `blog-first-testers.html` | `blog-first-testers-de.html` | draft |
+
+To publish one article (EN and DE together):
+
+1. Fill in every `<span class="todo">` (date, LinkedIn link, extra text) and remove the draft banner.
+2. Set `<meta name="robots">` to `index, follow`.
+3. On `blog.html` and `blog-de.html`, uncomment its card, set the date, and remove the "first post is coming soon" line.
+4. Add both URLs to `sitemap.xml`.
+
+The Blog link is in the nav and footer of every page (added with article 1).
 
 Every page (EN + DE) also has:
 
