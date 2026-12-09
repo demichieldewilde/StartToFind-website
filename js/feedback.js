@@ -31,6 +31,7 @@
       emailHint: "We only use this address to answer you, and delete it 6 months after our last message.",
       page: "The address of this page is sent along: ",
       privacy: "Stored in the EU and only used to improve StartToFind. Please don't include passwords or other sensitive information.",
+      privacyLink: "Privacy policy",
       website: "Website (leave this empty)",
       send: "Send",
       close: "Close",
@@ -61,6 +62,7 @@
       emailHint: "Wir verwenden diese Adresse nur, um Ihnen zu antworten, und löschen sie 6 Monate nach unserer letzten Nachricht.",
       page: "Die Adresse dieser Seite wird mitgeschickt: ",
       privacy: "Gespeichert in der EU und nur verwendet, um StartToFind zu verbessern. Bitte keine Passwörter oder andere sensible Daten angeben.",
+      privacyLink: "Datenschutzerklärung",
       website: "Website (bitte leer lassen)",
       send: "Senden",
       close: "Schließen",
@@ -135,7 +137,7 @@
       el("label", { "for": "sf-website", text: T.website }), el("input", { id: "sf-website", name: "website", type: "text", tabindex: "-1", autocomplete: "off" })
     ]);
     var pageNote = el("p", { className: "sf-note" }, [T.page, el("span", { className: "sf-url", text: pageUrl() })]);
-    var privacy = el("p", { className: "sf-note", text: T.privacy });
+    var privacy = el("p", { className: "sf-note" }, [T.privacy + " ", el("a", { href: "https://app.starttofind.com/?lang=" + lang + "#/privacy", target: "_blank", rel: "noopener", text: T.privacyLink })]);
     var alertBox = el("p", { className: "pf-alert sf-alert", role: "alert", hidden: "" });
     var send = el("button", { type: "submit", className: "btn btn-primary", text: T.send });
     var cancel = el("button", { type: "button", className: "btn btn-ghost", text: T.close });
