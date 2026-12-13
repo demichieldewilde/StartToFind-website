@@ -259,6 +259,12 @@ a { color: inherit; }
   max-width: 620px;
   margin: 0 0 32px;
 }
+.hero p.hero-also {
+  font-size: 15.5px;
+  font-weight: 700;
+  color: rgba(15,26,23,0.8);
+  margin: -16px 0 28px;
+}
 .hero-media {
   margin-top: 56px;
   border-radius: 20px;
@@ -390,6 +396,9 @@ p.section-sub {
   margin-bottom: 14px;
 }
 .status-pill.progress { background: #fdf1de; color: #9a6a12; }
+.status-pill.beta { background: #ece8fb; color: #5b45b0; }
+/* small pill inside a sentence, e.g. a Beta marker after one feature */
+.status-pill.inline { margin: 0 0 0 4px; padding: 2px 8px; font-size: 10.5px; vertical-align: 1px; }
 .row-text h3 { font-size: 23px; color: var(--ink); margin: 0 0 12px; letter-spacing: -0.4px; }
 .row-text p { font-size: 15.5px; margin: 0 0 14px; }
 .row-text ul { margin: 0; padding-left: 20px; }

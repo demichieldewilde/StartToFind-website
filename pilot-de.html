@@ -50,9 +50,9 @@
   <div class="container">
     <span class="badge">Pilotprojekt · Wien</span>
     <h1>Testen Sie StartToFind in Ihrem Geschäft. Das Pilotprojekt ist kostenlos.</h1>
-    <p class="lead">Wir testen StartToFind mit Geschäften jeder Größe in Wien, vom kleinen Laden bis zum großen Haus. Sie können Ihr Geschäft selbst in der App einrichten, oder Sie melden sich an, und wir helfen Ihnen beim Einrichten und kommen in Ihrem Geschäft vorbei. Beides ist kostenlos.</p>
+    <p class="lead">Wir testen StartToFind mit Geschäften jeder Größe in Wien, vom kleinen Laden bis zum großen Haus. Sie können Ihr Geschäft selbst in der App einrichten, oder Sie melden sich an, und wir helfen Ihnen beim Einrichten und kommen in Ihrem Geschäft vorbei. Beides ist kostenlos. Restaurants, Hotels, Hochschulen und öffentliche Gebäude sind ebenso willkommen.</p>
     <div class="btn-row" style="margin-top:28px">
-      <a href="https://app.starttofind.com/?lang=de" class="btn btn-lime" rel="noopener">Selbst ausprobieren ↗</a>
+      <a href="https://app.starttofind.com/?lang=de#/sites" class="btn btn-lime" rel="noopener">Selbst ausprobieren ↗</a>
       <a href="#apply" class="btn btn-ghost">Anmelden, wir helfen →</a>
     </div>
   </div>
@@ -100,7 +100,7 @@
           <li>Kund:innen finden Ihre Produkte und den Weg zum Regal</li>
           <li>Wenn Sie nicht weiterkommen, schreiben Sie uns</li>
         </ul>
-        <a href="https://app.starttofind.com/?lang=de" class="btn btn-primary" rel="noopener">Selbst ausprobieren ↗</a>
+        <a href="https://app.starttofind.com/?lang=de#/sites" class="btn btn-primary" rel="noopener">Selbst ausprobieren ↗</a>
         <p class="option-foot">Sie können sofort loslegen.</p>
       </div>
       <div class="option-card featured">
@@ -160,7 +160,7 @@
       <div class="timeline-step">
         <div class="step-no">Schritt 1 · Anmelden</div>
         <h4>Geschäft anlegen</h4>
-        <p>Allein: <a href="https://app.starttofind.com/?lang=de" rel="noopener" style="color:var(--dark);font-weight:700">Legen Sie Ihr Geschäft in der App an</a>. Kein Formular nötig. Mit unserer Hilfe: Schicken Sie uns das kurze Formular unten. Wir melden uns innerhalb von 2 Werktagen.</p>
+        <p>Allein: <a href="https://app.starttofind.com/?lang=de#/sites" rel="noopener" style="color:var(--dark);font-weight:700">Legen Sie Ihr Geschäft in der App an</a>. Kein Formular nötig. Mit unserer Hilfe: Schicken Sie uns das kurze Formular unten. Wir melden uns innerhalb von 2 Werktagen.</p>
       </div>
       <div class="timeline-step">
         <div class="step-no">Schritt 2 · Ihre Karte</div>
@@ -224,7 +224,7 @@
   <div class="container">
     <p class="eyebrow center">Anmeldung</p>
     <h2 class="section-title center">Anmelden, wir helfen beim Einrichten</h2>
-    <p class="section-sub center">Erzählen Sie uns kurz von Ihrem Geschäft. Wir melden uns innerhalb von 2 Werktagen, unverbindlich. Sie möchten lieber allein starten? Dann brauchen Sie dieses Formular nicht: <a href="https://app.starttofind.com/?lang=de" rel="noopener" style="color:var(--dark);font-weight:700;text-decoration:underline">Legen Sie Ihr Geschäft in der App an</a>.</p>
+    <p class="section-sub center">Erzählen Sie uns kurz von Ihrem Geschäft. Wir melden uns innerhalb von 2 Werktagen, unverbindlich. Sie möchten lieber allein starten? Dann brauchen Sie dieses Formular nicht: <a href="https://app.starttofind.com/?lang=de#/sites" rel="noopener" style="color:var(--dark);font-weight:700;text-decoration:underline">Legen Sie Ihr Geschäft in der App an</a>.</p>
 
     <div class="pilot-form-wrap">
       <form id="pilot-form" class="pilot-form" novalidate>
@@ -265,7 +265,7 @@
             <p id="pf-err-address" class="field-error" hidden></p>
           </div>
           <div class="pf-field full">
-            <label for="pf-type">Art des Geschäfts<span class="pf-req" aria-hidden="true">*</span></label>
+            <label for="pf-type">Art des Betriebs<span class="pf-req" aria-hidden="true">*</span></label>
             <select id="pf-type" name="shop_type" required>
               <option value="">Bitte wählen …</option>
               <option value="grocery">Lebensmittel</option>
@@ -275,6 +275,9 @@
               <option value="pharmacy_drugstore">Apotheke / Drogerie</option>
               <option value="books_stationery">Bücher &amp; Schreibwaren</option>
               <option value="sports">Sport</option>
+              <option value="restaurant_cafe">Restaurant / Café</option>
+              <option value="hotel">Hotel</option>
+              <option value="campus_public_building">Campus / öffentliches Gebäude</option>
               <option value="other">Sonstiges</option>
             </select>
             <p id="pf-err-shop_type" class="field-error" hidden></p>
