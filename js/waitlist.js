@@ -13,15 +13,15 @@
     en: {
       invalid: "Please enter a valid email address.",
       sending: "Subscribing…",
-      // Double opt-in: the subscription starts only when the link in the email is used (backend newsletterOptIn.ts).
-      done: "Thanks! Check your inbox to confirm your subscription. We only send you news once you click the link in that email.",
+      // No confirmation step: the subscription starts at once and the backend sends a welcome email.
+      done: "Thanks! You're subscribed. We've sent you a welcome email; every email has an unsubscribe link.",
       rate_limited: "Too many signups from this network. Please try again later.",
       failed: "We couldn't subscribe you right now. Please try again, or email " + MAIL + "."
     },
     de: {
       invalid: "Bitte eine gültige E-Mail-Adresse eingeben.",
       sending: "Wird angemeldet …",
-      done: "Danke! Bitte prüfen Sie Ihr Postfach und bestätigen Sie Ihr Abonnement. Neuigkeiten senden wir erst, wenn Sie auf den Link in dieser E-Mail geklickt haben.",
+      done: "Danke! Sie sind angemeldet. Wir haben Ihnen eine Willkommens-E-Mail geschickt; in jeder E-Mail können Sie sich mit einem Klick abmelden.",
       rate_limited: "Zu viele Anmeldungen aus diesem Netzwerk. Bitte später erneut versuchen.",
       failed: "Das hat gerade nicht geklappt. Bitte erneut versuchen oder an " + MAIL + " schreiben."
     }
