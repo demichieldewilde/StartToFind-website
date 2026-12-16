@@ -60,4 +60,14 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://starttofind.com/blog-why-start-to-find"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://starttofind.com/blog-why-start-to-find-de"/>
   </url>
+  <url>
+    <loc>https://starttofind.com/blog-empty-handed</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://starttofind.com/blog-empty-handed"/>
+    <xhtml:link rel="alternate" hreflang="de-AT" href="https://starttofind.com/blog-empty-handed-de"/>
+  </url>
+  <url>
+    <loc>https://starttofind.com/blog-empty-handed-de</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://starttofind.com/blog-empty-handed"/>
+    <xhtml:link rel="alternate" hreflang="de-AT" href="https://starttofind.com/blog-empty-handed-de"/>
+  </url>
 </urlset>

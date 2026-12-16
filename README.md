@@ -19,7 +19,7 @@ Each blog article goes online only after its LinkedIn post is live. Until then t
 | LinkedIn post | English | Deutsch | Status |
 |---|---|---|---|
 | 1. Why we started | `blog-why-start-to-find.html` | `blog-why-start-to-find-de.html` | live (LinkedIn 8 Dec 2026) |
-| 2. One in two leave empty-handed | `blog-empty-handed.html` | `blog-empty-handed-de.html` | draft |
+| 2. One in two leave empty-handed | `blog-empty-handed.html` | `blog-empty-handed-de.html` | live (LinkedIn 16 December 2026) |
 | 3. First testers | `blog-first-testers.html` | `blog-first-testers-de.html` | draft |
 
 To publish one article (EN and DE together):
