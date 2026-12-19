@@ -5,12 +5,13 @@
 /* ---------- Team (founders) ---------- */
 .team-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 22px;
-  max-width: 900px;
+  max-width: 1040px;
   margin: 0 auto;
 }
-@media (max-width: 760px) { .team-grid { grid-template-columns: 1fr; } }
+@media (max-width: 960px) { .team-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .team-grid { grid-template-columns: 1fr; } }
 .founder-card {
   background: var(--card);
   border: 1px solid var(--border);
@@ -25,6 +26,17 @@
   object-fit: cover;
   border-radius: 50%;
   border: 1px solid var(--border);
+}
+/* Initials until a photo is supplied. */
+.founder-photo-initials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--primary);
+  color: #fff;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
 }
 /* Shown until a real photo is supplied. */
 .founder-photo-placeholder {
