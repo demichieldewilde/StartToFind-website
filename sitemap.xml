@@ -1,73 +1,102 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- EN + DE pages. Draft blog articles (noindex) stay out until published: see README.md, "Blog". -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://starttofind.com/</loc>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://starttofind.com/"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://starttofind.com/index-de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://starttofind.com/"/>
   </url>
   <url>
     <loc>https://starttofind.com/index-de</loc>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://starttofind.com/"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://starttofind.com/index-de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://starttofind.com/"/>
   </url>
   <url>
     <loc>https://starttofind.com/product</loc>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://starttofind.com/product"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://starttofind.com/product-de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://starttofind.com/product"/>
   </url>
   <url>
     <loc>https://starttofind.com/product-de</loc>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://starttofind.com/product"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://starttofind.com/product-de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://starttofind.com/product"/>
   </url>
   <url>
     <loc>https://starttofind.com/pilot</loc>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://starttofind.com/pilot"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://starttofind.com/pilot-de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://starttofind.com/pilot"/>
   </url>
   <url>
     <loc>https://starttofind.com/pilot-de</loc>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://starttofind.com/pilot"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://starttofind.com/pilot-de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://starttofind.com/pilot"/>
   </url>
   <url>
     <loc>https://starttofind.com/about</loc>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://starttofind.com/about"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://starttofind.com/about-de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://starttofind.com/about"/>
   </url>
   <url>
     <loc>https://starttofind.com/about-de</loc>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://starttofind.com/about"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://starttofind.com/about-de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://starttofind.com/about"/>
   </url>
   <url>
     <loc>https://starttofind.com/blog</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://starttofind.com/blog"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://starttofind.com/blog-de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://starttofind.com/blog"/>
   </url>
   <url>
     <loc>https://starttofind.com/blog-de</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://starttofind.com/blog"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://starttofind.com/blog-de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://starttofind.com/blog"/>
   </url>
   <url>
     <loc>https://starttofind.com/blog-why-start-to-find</loc>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://starttofind.com/blog-why-start-to-find"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://starttofind.com/blog-why-start-to-find-de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://starttofind.com/blog-why-start-to-find"/>
   </url>
   <url>
     <loc>https://starttofind.com/blog-why-start-to-find-de</loc>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://starttofind.com/blog-why-start-to-find"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://starttofind.com/blog-why-start-to-find-de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://starttofind.com/blog-why-start-to-find"/>
   </url>
   <url>
     <loc>https://starttofind.com/blog-empty-handed</loc>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://starttofind.com/blog-empty-handed"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://starttofind.com/blog-empty-handed-de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://starttofind.com/blog-empty-handed"/>
   </url>
   <url>
     <loc>https://starttofind.com/blog-empty-handed-de</loc>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://starttofind.com/blog-empty-handed"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://starttofind.com/blog-empty-handed-de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://starttofind.com/blog-empty-handed"/>
   </url>
 </urlset>

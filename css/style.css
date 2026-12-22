@@ -57,7 +57,7 @@ body {
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
 }
-img, video { max-width: 100%; display: block; }
+img, video { max-width: 100%; height: auto; display: block; }
 a { color: inherit; }
 .container {
   max-width: var(--maxw);
@@ -477,7 +477,7 @@ p.section-sub {
   font-size: 12px; font-weight: 800; color: var(--muted);
   text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 8px;
 }
-.timeline-step h4 { margin: 0 0 8px; font-size: 15.5px; color: var(--ink); }
+.timeline-step h3 { margin: 0 0 8px; font-size: 15.5px; color: var(--ink); }
 .timeline-step p { margin: 0; font-size: 13.5px; }
 
 /* ---------- Partners strip ---------- */
@@ -576,7 +576,7 @@ footer {
   border-bottom: 1px solid rgba(15, 26, 23, 0.12);
 }
 .footer-brand { color: var(--ink); font-weight: 800; font-size: 18px; margin-bottom: 10px; }
-.footer-col h4 {
+.footer-col h3 {
   color: var(--ink); font-size: 12px; text-transform: uppercase;
   letter-spacing: 0.8px; margin: 0 0 14px;
 }

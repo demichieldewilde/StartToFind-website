@@ -18,6 +18,30 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
+  // Demo videos further down the page (data-autoplay, preload="none") only
+  // load and start once they are about to scroll into view.
+  // With reduced motion asked for, they stay still on their poster (the visitor can still press play).
+  var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var lazyVideos = reduceMotion ? [] : document.querySelectorAll("video[data-autoplay]");
+  function startVideo(v) {
+    v.muted = true;
+    var p = v.play();
+    if (p && p.catch) p.catch(function () {});
+  }
+  if ("IntersectionObserver" in window) {
+    var videoObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          startVideo(entry.target);
+          videoObserver.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: "200px 0px" });
+    lazyVideos.forEach(function (v) { videoObserver.observe(v); });
+  } else {
+    lazyVideos.forEach(startVideo);
+  }
+
   var path = location.pathname.split("/").pop() || "index.html";
   document.querySelectorAll(".nav-links a").forEach(function (a) {
     var href = a.getAttribute("href");

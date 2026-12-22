@@ -2,6 +2,8 @@
 
 A fully static site (plain HTML/CSS/JS, no build step, no backend) — ready to host on GitHub Pages.
 
+Every file in this folder is published on starttofind.com (it is served by Cloudflare, which also reads `_redirects`). Put internal notes and plans in `app_starttofind/docs/` (for example `website-seo.md`, `website-video-update-plan.md`), not here. `_redirects` sends `/README.md` to the home page.
+
 ## Pages
 
 - `index.html` — home
@@ -27,7 +29,8 @@ To publish one article (EN and DE together):
 1. Fill in every `<span class="todo">` (date, LinkedIn link, extra text) and remove the draft banner.
 2. Set `<meta name="robots">` to `index, follow`.
 3. On `blog.html` and `blog-de.html`, uncomment its card, set the date, and remove the "first post is coming soon" line.
-4. Add both URLs to `sitemap.xml`.
+4. Add both URLs to `sitemap.xml` (with `lastmod` and the en / de-AT / x-default alternates, like the other posts).
+5. Add the `BlogPosting` + `BreadcrumbList` JSON-LD and `article:published_time` to both files (copy them from `blog-empty-handed.html`), add the post to the `blogPost` list in the JSON-LD of `blog.html` / `blog-de.html`, and add a "Read more" link to it from the other posts. See `app_starttofind/docs/website-seo.md`.
 
 The Blog link is in the nav and footer of every page (added with article 1).
 
@@ -61,7 +64,7 @@ Then in the repo on GitHub: **Settings → Pages → Source → Deploy from a br
 
 ## SEO and custom domains
 
-The canonical URLs, language alternates, social preview images, `robots.txt`, and `sitemap.xml` use the production domain `https://starttofind.com/`. If the production domain changes, replace that origin consistently in all eight HTML files, `robots.txt`, and `sitemap.xml` before launch.
+The canonical URLs, language alternates, social preview images, `robots.txt`, and `sitemap.xml` use the production domain `https://starttofind.com/`. If the production domain changes, replace that origin consistently in all HTML files (including the JSON-LD blocks), `robots.txt`, and `sitemap.xml` before launch.
 
 Your site will be live at:
 

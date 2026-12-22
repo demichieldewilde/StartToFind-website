@@ -8,3 +8,10 @@
 /pilot-uk.html   /pilot     301
 /about-uk        /about     301
 /about-uk.html   /about     301
+
+# Internal notes are not part of the website. The host (Cloudflare) serves every
+# file in this folder, so send these back to the home page. Website notes and
+# plans belong in app_starttofind/docs/, not here.
+/README.md               /   301
+/SEO.md                  /   301
+/VIDEO-UPDATE-PLAN.md    /   301
